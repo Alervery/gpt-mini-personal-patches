@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="./docs/images/app-icon.png" width="100" alt="GPT Mini 个人改造补丁（公开版）项目图标" />
+
 # GPT Mini 个人改造补丁（公开版）
+
+</div>
 
 针对 **CoimgRain 的 Codex Mini / GPT Mini 桌面版 5.11.1（v5.11.1a）** 的可回滚改造层。保留上游账号、会员、授权、原有连接与聊天逻辑，补充项目路径归一、分组公平分页、折叠屏双栏和用户自备的线路入口。
 
