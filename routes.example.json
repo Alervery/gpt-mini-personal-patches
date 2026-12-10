@@ -1,0 +1,5 @@
+{
+  "local": {"enabled": false, "baseUrl": ""},
+  "relay": {"enabled": false, "baseUrl": ""},
+  "ipv6": {"enabled": false, "baseUrl": ""}
+}

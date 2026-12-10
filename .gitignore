@@ -1,0 +1,8 @@
+builds/
+snapshots/
+__pycache__/
+*.log
+.env*
+*.key
+*.p12
+*.keystore

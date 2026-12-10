@@ -1,0 +1,29 @@
+.fold-sidebar-toggle,.fold-sidebar-heading,#fold-sidebar-divider{display:none}
+body.mini-foldable{--fold-sidebar-width:50vw;--fold-sidebar-top:76px;--fold-content-left:0px}
+body.mini-foldable.fold-sidebar-open{--fold-content-left:var(--fold-sidebar-width)}
+body.mini-foldable .app>.topbar{left:0!important;right:0!important;width:100%!important;padding-left:12px!important;padding-right:12px!important}
+body.mini-foldable .fold-sidebar-toggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 42px;width:42px;height:42px;border:1px solid var(--line);border-radius:14px;background:var(--panel);color:var(--text);pointer-events:auto;touch-action:manipulation;cursor:pointer}
+body.mini-foldable .fold-sidebar-toggle svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+body.mini-foldable .fold-sidebar-toggle[aria-expanded=true]{color:#9ecbff;border-color:#9ecbff66;background:#9ecbff18}
+body.mini-foldable .app>.topbar>.title{min-width:0;flex:1 1 auto}
+body.mini-foldable .app>.thread{position:fixed!important;display:block!important;left:var(--fold-content-left)!important;right:0!important;top:var(--fold-sidebar-top)!important;bottom:0!important;width:auto!important;max-width:none!important;height:auto!important;margin:0!important;grid-column:auto!important;grid-row:auto!important;padding-top:12px!important;padding-left:16px!important;padding-right:16px!important;transform:none!important;transition:none!important;pointer-events:auto!important;overflow-y:auto!important;touch-action:pan-y}
+body.mini-foldable .app>.composer-shell{position:absolute!important;left:var(--fold-content-left)!important;right:0!important;width:auto!important;max-width:none!important;margin:0!important;padding-left:12px!important;padding-right:12px!important;grid-column:auto!important;grid-row:auto!important}
+body.mini-foldable #thread-menu-scrim{display:none!important;pointer-events:none!important}
+body.mini-foldable #thread-menu{display:none!important;position:fixed!important;left:8px!important;right:auto!important;top:calc(var(--fold-sidebar-top) + 48px)!important;bottom:8px!important;width:calc(var(--fold-sidebar-width) - 18px)!important;min-width:0!important;max-width:none!important;height:auto!important;min-height:0!important;max-height:none!important;box-sizing:border-box!important;margin:0!important;padding:8px!important;border:1px solid var(--line)!important;border-radius:18px!important;background:var(--bg)!important;box-shadow:none!important;transform:none!important;transition:none!important;overflow-x:hidden!important;overflow-y:auto!important;touch-action:pan-y!important;overscroll-behavior:contain!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;z-index:82!important}
+body.mini-foldable.fold-sidebar-open #thread-menu{display:block!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important}
+body.mini-foldable .fold-sidebar-heading{position:fixed;left:12px;top:var(--fold-sidebar-top);width:calc(var(--fold-sidebar-width) - 28px);height:40px;display:flex;align-items:center;gap:8px;z-index:83;color:var(--text);font-size:14px;font-weight:650;pointer-events:auto}
+body.mini-foldable .fold-sidebar-heading>span{flex:1}
+body.mini-foldable .fold-sidebar-heading button{min-width:36px;height:36px;border:1px solid var(--line);border-radius:11px;background:var(--panel);color:var(--text);font:inherit;cursor:pointer;touch-action:manipulation}
+body.mini-foldable .fold-sidebar-heading button:last-child{font-size:24px;line-height:1}
+body.mini-foldable #fold-sidebar-divider{display:block;position:fixed;left:calc(var(--fold-sidebar-width) - 9px);top:var(--fold-sidebar-top);bottom:8px;width:18px;z-index:90;cursor:col-resize;touch-action:none;pointer-events:auto;outline:none}
+body.mini-foldable #fold-sidebar-divider:before{content:'';position:absolute;left:8px;top:0;bottom:0;width:2px;border-radius:3px;background:var(--line)}
+body.mini-foldable #fold-sidebar-divider:after{content:'';position:absolute;left:5px;top:45%;width:8px;height:52px;border-radius:5px;background:#8996a5}
+body.mini-foldable #fold-sidebar-divider:focus-visible:after,body.fold-sidebar-dragging #fold-sidebar-divider:after{background:#9ecbff}
+body.mini-foldable .fold-sidebar-heading[hidden],body.mini-foldable #fold-sidebar-divider[hidden]{display:none!important}
+body.mini-foldable.fold-sidebar-dragging{user-select:none!important;-webkit-user-select:none!important;cursor:col-resize}
+body.mini-foldable .thread-menu .project-header,body.mini-foldable .thread-menu .thread-option,body.mini-foldable .thread-menu .thread-load-more{min-height:44px!important;pointer-events:auto!important;touch-action:pan-y!important}
+/* Question cards remain clickable above the draggable split boundary. */
+body.mini-foldable #approval-sheet{z-index:120!important}
+body.mini-foldable #approval-plan-scrim{z-index:119!important}
+.personal-recent-more{display:block;margin:4px 8px 8px;padding:10px;border:0;border-radius:8px;background:transparent;color:#9ecbff;cursor:pointer;font:inherit;min-height:44px}
+#approval-sheet[data-kind=user-input]{top:auto!important;left:calc(var(--fold-content-left,0px) + 12px)!important;right:12px!important;bottom:var(--personal-question-bottom,92px)!important;width:auto!important;max-width:none!important;margin:0!important;max-height:var(--personal-question-max-height,60vh)!important;overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box}

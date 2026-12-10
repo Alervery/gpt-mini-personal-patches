@@ -1,0 +1,9 @@
+#personal-route-menu[hidden]{display:none!important}
+#personal-route-menu{position:fixed;right:14px;top:calc(var(--topbar-float-top,20px) + var(--topbar-row-height,44px) + 12px);z-index:180;width:min(350px,calc(100vw - 28px));box-sizing:border-box;padding:16px;display:grid;gap:10px;border:1px solid var(--line,#424247);border-radius:20px;background:var(--bg,#141416);color:var(--text,#f5f5f5);box-shadow:0 16px 48px #0005}
+#personal-route-menu>strong{font-size:16px}
+#personal-route-menu button{display:grid;gap:5px;width:100%;text-align:left;padding:13px 14px;border:1px solid var(--line,#424247);border-radius:13px;background:var(--panel,#252529);color:inherit;font:inherit;touch-action:manipulation;cursor:pointer}
+#personal-route-menu button strong{font-size:15px}
+#personal-route-menu button small,#personal-route-menu p{font-size:12px;line-height:1.5;color:var(--muted,#acacb2)}
+#personal-route-menu button[aria-pressed=true]{border-color:#8ef0b7;background:#8ef0b714}
+#personal-route-menu button:disabled{opacity:.5;cursor:default}
+#personal-route-menu p{margin:0}
